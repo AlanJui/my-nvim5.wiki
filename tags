@@ -1,0 +1,30 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/Users/alanjui/workspace/nvim/my-nvim5.wiki/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	/78621a0a/
+Lua 開發環境	開發環境安裝作業.md	/^# Lua 開發環境$/;"	c
+Node.JS 開發環境	開發環境安裝作業.md	/^# Node.JS 開發環境$/;"	c
+Python 開發環境	開發環境安裝作業.md	/^# Python 開發環境$/;"	c
+XXX	Manjaro-21.1.2-i3-安裝作業.md	/^### XXX$/;"	S	chapter:異常診測與狀況排除
+YYY	Manjaro-21.1.2-i3-安裝作業.md	/^### YYY$/;"	S	chapter:異常診測與狀況排除
+ZZZ	Manjaro-21.1.2-i3-安裝作業.md	/^### ZZZ$/;"	S	chapter:異常診測與狀況排除
+下載網址	Manjaro-21.1.2-i3-安裝作業.md	/^# 下載網址$/;"	c
+安裝 Node.JS 直譯器管理器： n	開發環境安裝作業.md	/^## 安裝 Node.JS 直譯器管理器： n$/;"	s	chapter:Node.JS 開發環境
+安裝 Python 直譯器版本管理器： pyenv	開發環境安裝作業.md	/^## 安裝 Python 直譯器版本管理器： pyenv$/;"	s	chapter:Python 開發環境
+安裝 Python 虛擬環境管理器： pyenv-virtualenv	開發環境安裝作業.md	/^## 安裝 Python 虛擬環境管理器： pyenv-virtualenv$/;"	s	chapter:Python 開發環境
+安裝作業	開發環境安裝作業.md	/^### 安裝作業$/;"	S	section:Node.JS 開發環境""透過 n 管理器安裝 Node.JS 直譯器
+安裝作業程序	Manjaro-21.1.2-i3-安裝作業.md	/^# 安裝作業程序$/;"	c
+異常診測與狀況排除	Manjaro-21.1.2-i3-安裝作業.md	/^# 異常診測與狀況排除$/;"	c
+設定專案層級（Local）使用的 Python 直譯器	開發環境安裝作業.md	/^## 設定專案層級（Local）使用的 Python 直譯器$/;"	s	chapter:Python 開發環境
+設定系統層級（Global）使用的 Python 直譯器	開發環境安裝作業.md	/^## 設定系統層級（Global）使用的 Python 直譯器$/;"	s	chapter:Python 開發環境
+透過 n 管理器安裝 Node.JS 直譯器	開發環境安裝作業.md	/^## 透過 n 管理器安裝 Node.JS 直譯器$/;"	s	chapter:Node.JS 開發環境
+透過 pyenv 安裝 Python 直譯器	開發環境安裝作業.md	/^## 透過 pyenv 安裝 Python 直譯器$/;"	s	chapter:Python 開發環境
+驗證作業	開發環境安裝作業.md	/^### 驗證作業$/;"	S	section:Node.JS 開發環境""透過 n 管理器安裝 Node.JS 直譯器
+驗證作業程序	Manjaro-21.1.2-i3-安裝作業.md	/^# 驗證作業程序$/;"	c
