@@ -1,0 +1,1 @@
+[Manjaro 21.1.2 i3 下載官網](https://manjaro.org/download/#i3)
